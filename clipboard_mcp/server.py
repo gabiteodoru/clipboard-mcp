@@ -12,7 +12,7 @@ import pyperclip
 mcp = FastMCP("clipboard")
 
 
-@mcp.tool()
+@mcp.tool(structured_output=False)
 def read_clipboard() -> str:
     """
     Read text content from the system clipboard.
@@ -27,7 +27,7 @@ def read_clipboard() -> str:
         return f"❌ Failed to read clipboard: {str(e)}"
 
 
-@mcp.tool()
+@mcp.tool(structured_output=False)
 def write_clipboard(text: str) -> str:
     """
     Write text content to the system clipboard.
