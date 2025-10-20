@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "clipboard-mcp"
-version = "0.1.1"
+version = "0.1.2"
 description = "MCP Server for system clipboard integration"
 authors = [{name = "Gabi Teodoru", email = "gabiteodoru@gmail.com"}]
 license = {text = "MIT"}

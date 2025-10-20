@@ -2,6 +2,26 @@
 
 A Model Context Protocol (MCP) server that provides system clipboard read and write capabilities for AI assistants like Claude.
 
+## ⚠️ Important: Install System Dependencies First
+
+**Linux users must install clipboard utilities before using this package:**
+
+```bash
+# For X11 (most common)
+sudo apt install xclip xsel
+
+# For Wayland
+sudo apt install wl-clipboard
+
+# Other distributions
+sudo dnf install xclip xsel      # Fedora/RHEL
+sudo pacman -S xclip xsel         # Arch Linux
+```
+
+**WSL users:** Usually works out of the box using Windows clipboard tools. If you encounter issues, install `xclip xsel` as above.
+
+**macOS and Windows users:** No additional dependencies needed!
+
 ## Features
 
 - **read_clipboard**: Read text content from the system clipboard
@@ -45,36 +65,6 @@ git clone https://github.com/gabiteodoru/clipboard-mcp.git
 cd clipboard-mcp
 pip install -e .
 ```
-
-### Platform-Specific Setup
-
-The installation will display instructions for your platform. Here's what you need:
-
-#### Linux (X11)
-Install clipboard utilities:
-```bash
-sudo apt install xclip xsel
-```
-
-For other distributions:
-```bash
-# Fedora/RHEL
-sudo dnf install xclip xsel
-
-# Arch Linux
-sudo pacman -S xclip xsel
-```
-
-#### Linux (Wayland)
-```bash
-sudo apt install wl-clipboard
-```
-
-#### macOS
-No additional dependencies needed - uses built-in `pbcopy`/`pbpaste`.
-
-#### Windows/WSL
-No additional dependencies needed - uses built-in `clip.exe` and PowerShell.
 
 ## Usage
 
